@@ -1,0 +1,46 @@
+{
+  "notice": "Всі дані вигадані для вправи; не реальні учні/результати.",
+  "name": "Олена",
+  "subject": "математика, НМТ",
+  "experienceYears": 9,
+  "examples": [
+    [
+      140,
+      178
+    ],
+    [
+      150,
+      185
+    ],
+    [
+      128,
+      162
+    ]
+  ],
+  "exampleYear": 2025,
+  "lessonMinutes": 60,
+  "platform": "Zoom",
+  "recording": true,
+  "formats": [
+    {
+      "type": "Індивідуально",
+      "uah": 400,
+      "unit": "год"
+    },
+    {
+      "type": "Міні-група",
+      "uah": 220,
+      "unit": "год",
+      "maxStudents": 4
+    },
+    {
+      "type": "Інтенсив",
+      "uah": 3800,
+      "unit": "міс",
+      "lessons": 8
+    }
+  ],
+  "trialFree": true,
+  "booking": "https://example.com/?action=trial-lesson",
+  "viberNumber": null
+}
